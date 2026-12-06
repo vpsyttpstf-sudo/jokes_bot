@@ -1,0 +1,1 @@
+aiogram>=3.7,<4.0\naiosqlite>=0.20.0\nAPScheduler>=3.10,<4.0\npython-dotenv>=1.0.0\n
